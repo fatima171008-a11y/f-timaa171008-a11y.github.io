@@ -1,0 +1,249 @@
+
+html{
+    
+     background-color: #625e5b;
+    opacity: 0.8;
+    background: linear-gradient(135deg, #90919955 25%, transparent 25%) -10px 0/ 20px 20px, linear-gradient(225deg, #909199 25%, transparent 25%) -10px 0/ 20px 20px, linear-gradient(315deg, #90919955 25%, transparent 25%) 0px 0/ 20px 20px, linear-gradient(45deg, #909199 25%, #625e5b 25%) 0px 0/ 20px 20px;
+}
+
+.nata {
+    width: 150px;
+    height: 135px;
+    border-radius: 50%;
+}
+
+.natas {
+    width: 150px;
+    height: 135px;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    margin: 0;
+}
+
+.contenedor:hover .natas {
+    opacity: 1;
+}
+.redsocial{
+    border-radius: 10px;
+    outline: 2px solid rgb(0, 0, 0);
+    color: white;
+    font-family: 'Libre Baskerville', serif;
+}
+.redsocials{
+    border-radius: 10px;
+    outline: 2px solid rgb(0, 0, 0);
+    color: white;
+    font-family: 'Libre Baskerville', serif;
+}
+nav {
+    
+    padding: 10px;
+    text-align: center;
+   
+}
+nav a{
+    display: inline-block;
+    width: auto;
+    height: auto;
+    line-height: 30px;
+    margin-right: 20px;
+    text-align: center;
+    background-color: #333;
+    color: #fff;
+    border-radius: 50%;
+    font-size: 18px;
+   
+}
+.tuit, .spotifi, .yutube, .instabb{
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    margin-right: 20px;
+    text-align: center;
+    background-color: #333;
+    color: #fff;
+    border-radius: 50%;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+}
+
+.tuit:hover{
+    background-color: #00acee; 
+}
+.spotifi:hover{
+    background-color: #1ED25E; 
+}
+.yutube:hover{
+    background-color: #FE0000; 
+}
+.instabb:hover{
+    background-color: #FE0F61; 
+}
+aside, main {
+    display: inline-block;
+}
+.lal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor {
+    position: relative;
+    display: inline-block;
+    margin: 0;
+}
+main {
+    flex: 1;
+    float: right;
+}
+aside{
+    flex: 1;
+    display: inline-block;
+}
+.contesli{
+    display: flex;
+    align-items: flex-start;
+    
+
+}
+.sliders{
+    aspect-ratio: 10/16;
+    width: 400px;
+    position: relative;
+    display: flex;
+    overflow: scroll;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    overflow-y: hidden;
+
+}
+.sliders img {
+    width: 100%;
+    left: 0;
+    position: sticky;
+    object-fit: cover;
+    border-radius: 5px;
+    scroll-snap-align: center;
+}
+.slider {
+    aspect-ratio: 10/16;
+    width: 400px;
+    position: relative;
+    display: flex;
+    overflow: scroll;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    overflow-y: hidden;
+
+}
+
+.slider img {
+    width: 100%;
+    left: 0;
+    position: sticky;
+    object-fit: cover;
+    border-radius: 5px;
+    scroll-snap-align: center;
+}
+
+.lolol{
+    display: flex;
+}
+button {
+    border-radius: 18px;
+    
+  }
+.lalal{
+    display: flex;
+    justify-content: center;
+}
+#btnIniciosesion, #btnRegistro{
+    margin: 0 20px;
+    font-size: medium;
+    background-color: #996C29;
+    color: white;
+    margin-top: 20px;
+    padding: 10px 20px;
+}
+.holiini{
+    color: white;
+   border: none;
+   height: 548px;
+   width: auto;
+    padding: 1.5rem;
+    font-size: 1.5rem;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Libre Baskerville', serif;
+    text-align: center;
+    background-color: #00000083;
+    margin: 0;
+  padding: 0;
+}
+#username, #password, #nombre, #email{
+   width: 70%;
+   display: block;
+   margin: auto;
+   background-color: transparent;
+   border: none;
+   text-align: center;
+   outline: none;
+   padding: .2rem 0;
+   font-size: .9rem;
+   color: white;
+   border-bottom: solid thin white;
+   margin-bottom: 2rem;
+}
+.botonperron{
+    width: 70%;
+    margin: auto;
+    border: solid thin white;
+    padding: .7rem;
+    border-radius: 2rem;
+    background-color: white;
+    font-weight: 600;
+    margin-top: 3rem;
+    font-size: .8rem;
+    cursor: pointer;
+    color: black;
+}
+.holinono{
+    color: white;
+   border: none;
+   height: 548px;
+   width: auto;
+    padding: 1.5rem;
+    font-size: 1.5rem;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Libre Baskerville', serif;
+    text-align: center;
+    background-color: #3333336e;
+    margin: 0;
+  padding: 0;
+} 
+.botonperronsisimo{
+    width: 70%;
+    margin: auto;
+    border: solid thin white;
+    padding: .7rem;
+    border-radius: 2rem;
+    background-color: white;
+    font-weight: 600;
+    margin-top: 3rem;
+    font-size: .8rem;
+    cursor: pointer;
+    color: black;
+}
+  
+  
+  
+  

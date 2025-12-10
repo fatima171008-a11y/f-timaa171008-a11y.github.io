@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Conciertos</title>
+    <link rel="stylesheet" type="text/css" href="tarjeta.css">
+</head>
+<body>
+
+<form id="loginForm">
+    <div class="holiini">
+        <h2>Ingresa los datos de tu tarjeta</h2>
+        <input type="text" id="username" placeholder="Propietario de la tarjeta" name="proptar" required>
+        <input type="password" id="password" placeholder="Numeros de seguridad" name="numseg" required>
+        <button type="submit" class="botonperron">Iniciar sesión</button>
+    </div>
+</form>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const botonPerron = document.querySelector(".botonperron");
+    const form = document.getElementById("loginForm");
+    
+    form.addEventListener("submit", function(event) {
+        event.preventDefault();  
+        alert("Gracias por tu compra");
+        window.location.href = "proyectow1.html";
+    });
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+html{
+    
+  background-color: #625e5b;
+  opacity: 0.8;
+  background: linear-gradient(135deg, #90919955 25%, transparent 25%) -10px 0/ 20px 20px, linear-gradient(225deg, #909199 25%, transparent 25%) -10px 0/ 20px 20px, linear-gradient(315deg, #90919955 25%, transparent 25%) 0px 0/ 20px 20px, linear-gradient(45deg, #909199 25%, #625e5b 25%) 0px 0/ 20px 20px;
+}
+
+.aaaah {
+    display: flex;
+    height: 20%; 
+    color: white;
+    background-color: rgba(128, 128, 128, 0.473);
+    font-family: 'Libre Baskerville', serif;
+  }
+  
+  .aaaah h1 {
+    flex: 1; 
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    margin: 0;
+    font-size: 30px;
+  }
+
+.natamalo {
+    flex: 1;
+    max-width: 33%;
+}
+
+.natasinger {
+    flex: 1;
+    max-width: 33%;
+}
+
+.natamedi {
+    flex: 1;
+    max-width: 33%;
+}
+
+.natajaula {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .natajaula img {
+    transition: transform 0.3s ease, filter 0.3s ease;
+  }
+  
+  .natajaula img:hover {
+    transform: scale(1.1);
+    filter: grayscale(0%);
+  }
+  
+  .natajaula img:not(:hover) {
+    filter: grayscale(100%);
+  }
